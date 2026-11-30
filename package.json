@@ -45,13 +45,13 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "jsdom": "^29.0.0",
-    "postcss": "^8.5.33",
+    "postcss": "^8.5.34",
     "tailwindcss": "^3.4.17",
     "typescript": "^5",
     "vitest": "^4.1.0",
     "web-push": "^3.6.7",
-    "@opennextjs/cloudflare": "^1.20.18",
-    "wrangler": "^4.165.0"
+    "@opennextjs/cloudflare": "^1.20.19",
+    "wrangler": "^4.168.0"
   },
   "packageManager": "pnpm@10.26.1",
   "pnpm": {
